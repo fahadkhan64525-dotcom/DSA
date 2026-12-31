@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0680-valid-palindrome-ii) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0268-missing-number) |
 | [0905-sort-array-by-parity](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/fahadkhan64525-dotcom/DSA/tree/master/0922-sort-array-by-parity-ii) |
